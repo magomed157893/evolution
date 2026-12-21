@@ -1,0 +1,23 @@
+CompileFlags:
+  Add: [-Wall, -Wextra, -Wshadow, -Wconversion]
+Completion:
+  AllScopes: true
+  ArgumentLists: FullPlaceholders
+  HeaderInsertion: IWYU
+  CodePatterns: All
+  MacroFilter: ExactPrefix
+InlayHints:
+  Enabled: false
+Hover:
+  ShowAKA: true
+  MacroContentsLimit: 0
+---
+If:
+  PathMatch: '.*\.(cpp|cc|cxx|hpp|hh|hxx|cppm|inl)'
+CompileFlags:
+  Add: [-std=c++23]
+---
+If:
+  PathMatch: '.*\.c'
+CompileFlags:
+  Add: [-std=c23]
