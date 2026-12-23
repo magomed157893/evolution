@@ -1,24 +1,15 @@
 #pragma once
 
-// char
 typedef unsigned char byte;
 
-// short
-typedef  unsigned short ushort;
+typedef unsigned short ushort;
 
-// int
 typedef unsigned int uint;
 
-// long
 typedef unsigned long ulong;
 
 typedef long long          llong;
 typedef unsigned long long ullong;
-
-// float
-// double
-
-// ---
 
 typedef signed char  int8;
 typedef signed short int16;
@@ -54,16 +45,12 @@ typedef double float64;
 typedef float32 fp32;
 typedef float64 fp64;
 
-// ---
-
 typedef int64  ssize;
 typedef int64  ptrdiff;
 typedef uint64 size;
 typedef uint64 uintptr;
 
 typedef typeof(nullptr) Nullptr;
-
-// ---
 
 #if __SIZEOF_LONG__ == 8
 #define I64(X) X##l
