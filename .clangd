@@ -1,23 +1,38 @@
 CompileFlags:
-  Add: [-Wall, -Wextra, -Wshadow, -Wconversion]
+  Add:
+    - -std=c23
+    - -Wall
+    - -Wextra
+    - -Werror
+    - -Wshadow
+    - -Wconversion
+    - -Wassign-enum
+    - -Wenum-conversion
+    - -Wenum-compare
+    - -Wenum-enum-conversion
+    - -Wenum-float-conversion
+    - -Wswitch-enum
+
+Index:
+  StandardLibrary: false
+
 Completion:
-  AllScopes: true
+  AllScopes: false
   ArgumentLists: FullPlaceholders
   HeaderInsertion: IWYU
   CodePatterns: All
   MacroFilter: ExactPrefix
+
 InlayHints:
   Enabled: false
+
 Hover:
   ShowAKA: true
   MacroContentsLimit: 0
+
 ---
+
 If:
-  PathMatch: '.*\.(cpp|cc|cxx|hpp|hh|hxx|cppm|inl)'
+  PathMatch: '.*\.(c|h)'
 CompileFlags:
-  Add: [-std=c++23]
----
-If:
-  PathMatch: '.*\.c'
-CompileFlags:
-  Add: [-std=c23]
+  Add: [-x, c]
